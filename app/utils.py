@@ -15,9 +15,10 @@ import numpy as np
 import torch
 import soundfile as sf
 import whisperx
+from whisperx.diarize import DiarizationPipeline
 
 
-from app.config import BATCH_SIZE
+from app.config import BATCH_SIZE, MODEL_NAME
 
 
 load_dotenv()
