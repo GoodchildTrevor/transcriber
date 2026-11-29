@@ -1,6 +1,7 @@
 import asyncio
 import faulthandler
 from functools import lru_cache
+import gc
 import os
 import logging
 
