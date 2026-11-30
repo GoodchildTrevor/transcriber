@@ -10,10 +10,8 @@ import subprocess
 
 
 from fastapi import FastAPI, UploadFile
-import librosa
 import numpy as np
 import torch
-import soundfile as sf
 import whisperx
 from whisperx.diarize import DiarizationPipeline
 
