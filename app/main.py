@@ -23,7 +23,6 @@ from app.config import (
     COMPUTE_TYPE,
     LANGUAGE,
     MODEL_NAME,
-    WHISPERX_THREADS,
     MAX_CONCURRENT_TRANSCRIPTIONS
 )
 
@@ -152,7 +151,7 @@ async def upload_file(
         except RuntimeError as e:
             logger.error(f"Transcription failed: {e}")
             raise HTTPException(status_code=500, detail=str(e))
-        except Exception as e:
+        except Exception:
             logger.exception("Unexpected error in transcription")
             raise HTTPException(status_code=500, detail="Internal transcription error")
 
